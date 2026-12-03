@@ -1,0 +1,4 @@
+{
+  "usb_serial": "YOUR_USB_MOUSE_SERIAL",
+  "receiver_serial": "YOUR_2_4_GHZ_RECEIVER_SERIAL"
+}
